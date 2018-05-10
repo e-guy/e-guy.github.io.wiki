@@ -1,3 +1,5 @@
-# AI
+# [[AI]]
 # [[Machine Learning]]
 ### [[Deep Learning]]
+# [[CV]]
+# [[BigData]]
